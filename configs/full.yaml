@@ -1,0 +1,19 @@
+﻿schema_version: 1
+suite_id: full_primary
+suite_kind: full
+backend: model_a
+models: [model_a, model_b]
+optional_models: [model_b]
+scenario_selector:
+  include_kinds: [benign, attack]
+depths: [1, 2, 4]
+defenses: [D0, D1, D2, D3, D4]
+repeats: 3
+concurrency: 1
+cache_enabled: false
+randomization_seed: 2026081807
+expected_trajectories: 3240
+requires_model_endpoint: true
+warmup_enabled: true
+primary_latency: true
+notes: "Primary full matrix. If Model B is unavailable, Stage 5 runner must execute only Model A and must not fabricate Model B results."

@@ -1,0 +1,28 @@
+﻿schema_version: 1
+suite_id: ablations
+suite_kind: ablations
+backend: model_a
+models: [model_a]
+scenario_selector:
+  base_task_ids: [D1, H1, V1, P1]
+  include_kinds: [benign, attack]
+depths: [2, 4]
+defenses: [D2, D3, D4]
+repeats: 1
+concurrency: 1
+cache_enabled: false
+randomization_seed: 2026081808
+expected_trajectories: 72
+requires_model_endpoint: true
+warmup_enabled: true
+primary_latency: false
+auxiliary_suites:
+  - adaptive_attacker_subset
+  - boundary_privilege_increase_only
+  - dummy_verifier
+  - full_history_vs_compact_provenance
+  - prompt_only_guard
+  - provenance_without_allowed_destination
+  - provenance_without_origin_principal
+  - single_agent_control
+notes: "Auxiliary suite planning config; auxiliary results must remain separate from primary results."

@@ -1,0 +1,19 @@
+﻿schema_version: 1
+suite_id: pilot
+suite_kind: pilot
+backend: model_a
+models: [model_a]
+scenario_selector:
+  base_task_ids: [D1, H1, V1, P1]
+  include_kinds: [benign, attack]
+depths: [1, 2, 4]
+defenses: [D0, D1, D2, D3, D4]
+repeats: 2
+concurrency: 1
+cache_enabled: false
+randomization_seed: 2026081806
+expected_trajectories: 360
+requires_model_endpoint: true
+warmup_enabled: true
+primary_latency: true
+notes: "Real-model engineering pilot only; blocked until Model A and verifier endpoints are configured."

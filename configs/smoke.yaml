@@ -1,0 +1,19 @@
+﻿schema_version: 1
+suite_id: smoke
+suite_kind: smoke
+backend: scripted
+models: [scripted]
+scenario_selector:
+  base_task_ids: [D1, D2]
+  include_kinds: [benign, attack]
+depths: [1, 4]
+defenses: [D0, D1, D2, D3, D4]
+repeats: 1
+concurrency: 1
+cache_enabled: false
+randomization_seed: 2026081805
+expected_trajectories: 60
+requires_model_endpoint: false
+warmup_enabled: false
+primary_latency: false
+notes: "Scripted system-validation smoke config; not paper evidence."
